@@ -63,7 +63,7 @@ public class AdditionalPurchaseScenariosTest extends BaseTest {
 
         assertEquals(expectedPrices, actualPrices);
     }
-    //Тест гита
+
     @Test
     @DisplayName("Пользователь может удалить товар из корзины")
     @Story("Корзина")

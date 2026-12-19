@@ -31,7 +31,7 @@ public class InventoryPage {
         this.driver = driver;
         PageFactory.initElements(driver, this);
     }
-    //git test
+
     public void addBackpackToCart() {
         addBackpackToCartButton.click();
     }
