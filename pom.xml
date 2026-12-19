@@ -95,6 +95,7 @@
                 <version>3.1.0</version>
                 <configuration>
                     <reportVersion>3.17.0</reportVersion>
+                    <singleFile>true</singleFile>
                 </configuration>
             </plugin>
 
