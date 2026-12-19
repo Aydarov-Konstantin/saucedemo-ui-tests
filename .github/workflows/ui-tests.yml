@@ -27,6 +27,9 @@ jobs:
       - name: Run tests
         run: mvn --batch-mode test
 
+      - name: Create report
+        run: mvn --batch-mode allure report
+
       - name: Upload Allure results
         if: always()
         uses: actions/upload-artifact@v4
